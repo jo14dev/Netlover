@@ -16,7 +16,9 @@ Estudo no curso de Administração de Sistemas Informáticos de Base de Dados e 
 
 <br clear="left">
 
----
+<p align="center">
+  <img src="divisor.svg" alt="" width="100%">
+</p>
 
 ### A estudar agora
 
@@ -40,11 +42,17 @@ Estudo no curso de Administração de Sistemas Informáticos de Base de Dados e 
 
 <sub>Cisco Packet Tracer · Wireshark · Arch Linux · Python (a aprender)</sub>
 
+<p align="center">
+  <img src="terminal.svg" alt="Terminal a fazer ping a um router" width="100%">
+</p>
+
 ### Projetos
 
 O portfólio está em desenvolvimento. Os laboratórios e as notas vão aparecer aqui à medida que os fizer.
 
----
+<p align="center">
+  <img src="divisor.svg" alt="" width="100%">
+</p>
 
 <h2 align="center">Contactos</h2>
 

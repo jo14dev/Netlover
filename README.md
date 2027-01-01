@@ -2,9 +2,6 @@
   <img src="banner.svg" alt="netlover, João Brito" width="100%">
 </p>
 
-<p align="center">
-  <img src="rede.svg" alt="Animação de uma rede: PC, switch, router, nuvem e servidor" width="100%">
-</p>
 
 <h2 align="center">Sobre mim</h2>
 
